@@ -13,7 +13,7 @@ bool event_triggered(double interval)
 	if (current_time - last_update_time >= interval)
 	{
 		last_update_time = current_time;
-		true;
+		return true;
 	}
 	else
 	{
